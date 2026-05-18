@@ -1,0 +1,14 @@
+name = "db-foto-photo-upload"
+main = "src/index.ts"
+compatibility_date = "2026-05-09"
+
+[vars]
+FIREBASE_PROJECT_ID = "dvfoto-app"
+
+# Set these with `wrangler secret put ...` in production:
+# GOOGLE_CLIENT_ID
+# GOOGLE_CLIENT_SECRET
+# GOOGLE_REFRESH_TOKEN
+# GOOGLE_DRIVE_FOLDER_ID
+# Optional JSON map for extra allowed root folders, for example:
+# GOOGLE_DRIVE_FOLDER_IDS='{"campo":"google-folder-id","revision":"another-folder-id"}'

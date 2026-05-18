@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "229488029519",
+    "project_id": "dvfoto-app",
+    "storage_bucket": "dvfoto-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:229488029519:android:7fa4e66af3a1b1240e9f3a",
+        "android_client_info": {
+          "package_name": "com.example.dvfoto_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlZtx-KcUszUOWDFalpFhu-L9xAGrcJ3E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
